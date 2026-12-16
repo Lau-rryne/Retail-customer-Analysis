@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+.env
+.env.local
+*.key
+
+venv/
+.venv/
+
+.DB_store
+THumbs.db
